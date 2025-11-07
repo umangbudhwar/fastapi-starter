@@ -16,7 +16,7 @@ from loguru import logger
 from pydantic import StrictBool, StrictInt, StrictStr
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
-from src.api import openapi_router
+from src.api import base_router, openapi_router
 from src.api.v1.routers import router as v1_routers
 from src.common import AnyVal, BaseModel, UntypedDict
 from src.db.database import DatabaseConfig, init_engine
@@ -108,6 +108,7 @@ class Server:
     def register_routers(self, app: FastAPI) -> None:
         """Register all routers."""
         app.include_router(v1_routers)
+        app.include_router(base_router.router)
 
     def setup_cors_middleware(self, app: FastAPI, cors_config: CORSConfig) -> None:
         """Setup CORS middleware."""

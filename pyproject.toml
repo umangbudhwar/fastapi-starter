@@ -4,14 +4,14 @@ version = "0.1.0"
 description = "Starter project for FastAPI"
 readme = "README.md"
 authors = [
-  { name = "Umang Budhwar", email = "umangbudhwar@gmail.com" },
+  { name = "umangbudhwar", email = "umangbudhwar@gmail.com" },
 ]
 requires-python = ">=3.13"
 dependencies = [
-  "duckdb-engine>=0.17.0",
+  "duckdb-engine>=0.17.0,<1.0",
   "fastapi[standard]>=0.120.2,<1.0",
-  "loguru>=0.7.3",
-  "pydantic-settings>=2.11.0",
+  "loguru>=0.7.3,<1.0",
+  "pydantic-settings>=2.11.0,<3.0",
   "sqlalchemy>=2.0.44,<3.0",
   "sqlmodel>=0.0.27,<1.0",
 ]

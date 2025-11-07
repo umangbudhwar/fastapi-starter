@@ -1,9 +1,4 @@
-"""Database utilities using SQLModel.
-
-This module replaces direct SQLAlchemy usage with SQLModel constructs.
-It provides the engine, session dependency, and schema creation utilities
-required by the application server and routers.
-"""
+"""Database utilities using SQLModel."""
 
 from collections.abc import Generator
 
